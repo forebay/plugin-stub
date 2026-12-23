@@ -1,0 +1,80 @@
+{
+  "format": 3,
+  "name": "plugin-stub",
+  "homes": [
+    {
+      "provider": "github",
+      "account": "forebay"
+    }
+  ],
+  "description": "The smallest real weivel plugin, kept as a GitHub template another plugin starts from.",
+  "topics": [
+    "ai",
+    "ai-proxy",
+    "example",
+    "forebay",
+    "llm",
+    "plugin",
+    "template",
+    "typescript",
+    "weivel"
+  ],
+  "implements": [
+    {
+      "id": "git:db22cf016187d41a7d0d0849c3f029b4f5151700",
+      "at": [
+        "github:1497760831"
+      ],
+      "standards": [
+        {
+          "name": "versions",
+          "version": 1
+        },
+        {
+          "name": "git",
+          "version": 1
+        },
+        {
+          "name": "naming",
+          "version": 1
+        },
+        {
+          "name": "gitignore",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "git:9b4c05d5e822c4d21bbbbad98c6733fdfd1d9036",
+      "at": [
+        "github:1427561829"
+      ],
+      "commit": "709484ec264321abc164efdbfe04988b7b149a70",
+      "path": "siblings/typescript",
+      "nested": [
+        "core",
+        "standard",
+        "conformance",
+        "libffi"
+      ]
+    },
+    {
+      "id": "git:47990e995ce01f1ae67bc22efb0559e9542ee1f0",
+      "at": [
+        "github:1434914426"
+      ],
+      "commit": "828859a54974aa67dbdfd052cf2c72045339852f",
+      "path": "siblings/library",
+      "nested": [
+        "core",
+        "standard",
+        "c",
+        "libffi",
+        "naula",
+        "download"
+      ]
+    }
+  ]
+}
