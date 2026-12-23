@@ -1,7 +1,7 @@
 {
   "name": "plugin-stub",
   "version": "2.0.0",
-  "description": "The smallest real weivel plugin: one service, one action and two settings, kept as a template another plugin starts from.",
+  "description": "The smallest real weivel plugin, a GitHub template to start your own from.",
   "main": "dist/plugin.js",
   "type": "module",
   "license": "MIT",

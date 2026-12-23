@@ -7,7 +7,7 @@
       "account": "forebay"
     }
   ],
-  "description": "The smallest real weivel plugin, kept as a GitHub template another plugin starts from.",
+  "description": "The smallest real weivel plugin, a GitHub template to start your own from.",
   "topics": [
     "ai",
     "ai-proxy",
