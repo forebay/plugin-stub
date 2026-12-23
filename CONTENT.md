@@ -1,6 +1,35 @@
-The smallest real weivel plugin, kept as a GitHub template another plugin starts from. It registers one service,
-declares one action that calls it, and reads two settings, so a new plugin begins from something that already loads
-under the host program and passes its tests.
+It has one action, `greet`, which answers a text from its settings. So a new plugin begins from something that already
+loads and passes its tests.
+
+## Part of
+
+- **weivel** is the plugin engine: it loads plugins of several languages and lets them use each other.
+  [weivel/core](https://github.com/weivel/core) is its core.
+- **spisor** installs and runs plugins for AI tools; its program `spisor-host` is in
+  [spisor/library](https://github.com/spisor/library).
+- **forebay** is the AI proxy built on both. To write a provider for it, start from
+  [provider-stub](https://github.com/forebay/provider-stub) instead.
+
+## State
+
+Never released, and nothing to install: it is there to be copied.
+
+## Build and test
+
+You need Node.js 22 or newer, CMake, a C compiler and [naula](https://github.com/naula/naula), which checks out the
+other repositories at the commits `repo.json` names.
+
+```
+naula siblings
+npm ci --prefix siblings/typescript
+npm run build --prefix siblings/typescript
+npm ci
+npm test
+```
+
+## Reference
+
+The rest is for people who work on this repository or build on it.
 
 ## What it is not
 
