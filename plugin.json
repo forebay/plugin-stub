@@ -1,9 +1,14 @@
 {
-  "api": 1,
   "importName": "plugin-stub",
   "id": "plugin-stub",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "language": "typescript",
+  "contracts": {
+    "weivel.typescript": 1,
+    "plugin-stub:actions": 1,
+    "weivel.config": 1,
+    "weivel.log": 1
+  },
   "entry": "dist/plugin.js",
   "bundle": {
     "entry": "src/plugin.ts"
@@ -11,7 +16,10 @@
   "displayName": "Stub Plugin",
   "services": {
     "provides": ["plugin-stub:actions"],
-    "consumes": ["weivel.config", "weivel.log"]
+    "consumes": [
+      {"id": "weivel.config", "optional": false},
+      {"id": "weivel.log", "optional": false}
+    ]
   },
   "actions": {
     "greet": {
