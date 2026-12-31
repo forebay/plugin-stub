@@ -1,5 +1,5 @@
 {
-  "format": 3,
+  "format": 4,
   "name": "plugin-stub",
   "homes": [
     {
@@ -23,7 +23,10 @@
     {
       "id": "git:db22cf016187d41a7d0d0849c3f029b4f5151700",
       "at": [
-        "github:1497760831"
+        {
+          "url": "https://github.com/intisy/standards.git",
+          "number": "github:1497760831"
+        }
       ],
       "standards": [
         {
@@ -49,7 +52,10 @@
     {
       "id": "git:9b4c05d5e822c4d21bbbbad98c6733fdfd1d9036",
       "at": [
-        "github:1427561829"
+        {
+          "url": "https://github.com/weivel/typescript.git",
+          "number": "github:1427561829"
+        }
       ],
       "commit": "8c93b2e5220c82c707b99ff4228192d4ef2944e7",
       "path": "siblings/typescript",
@@ -63,7 +69,10 @@
     {
       "id": "git:47990e995ce01f1ae67bc22efb0559e9542ee1f0",
       "at": [
-        "github:1434914426"
+        {
+          "url": "https://github.com/spisor/library.git",
+          "number": "github:1434914426"
+        }
       ],
       "commit": "78dec3998a8eee8d90fa2ea3ea3d7e665d3bfe2b",
       "path": "siblings/library",
